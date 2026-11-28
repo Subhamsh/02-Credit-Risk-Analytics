@@ -8,7 +8,6 @@ select
 from credit_default_risk;
 
 --loan_amnt max and min values															500-40,000
-select min(loan_amnt), max(loan_amnt)
 from credit_default_risk cdr ;
 
 --loan_amnt null%																		100%
